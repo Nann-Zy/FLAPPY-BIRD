@@ -1,0 +1,35 @@
+name: flutter_client
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flame: ^1.35.0
+  flame_audio: ^2.10.0
+  web_socket_channel: ^3.0.3
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/background.png
+    - assets/images/bird.png
+    - assets/images/pipes.png
+    - assets/images/pipes2.png
+    - assets/audio/sound_dead.mp3
+    - assets/audio/jump.mp3
+    - assets/audio/money-soundfx.mp3
+
